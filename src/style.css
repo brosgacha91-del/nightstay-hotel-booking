@@ -90,6 +90,19 @@ body { margin: 0; min-width: 320px; }
 .cancel-button { margin-top: 12px; padding: 10px 14px; border: 1px solid #c0392b; border-radius: 8px; background: white; color: #c0392b; cursor: pointer; }
 .empty-text { padding: 30px; background: white; border-radius: 12px; color: #697386; }
 
+.filter-box {
+  width: 88%;
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  gap: 16px;
+  align-items: end;
+}
+
+.filter-box label { display: grid; gap: 8px; flex: 1; font-weight: 700; }
+.filter-box select { width: 100%; padding: 12px; border: 1px solid #ccd3df; border-radius: 8px; background: white; }
+.hotel-card[hidden] { display: none; }
+
 @media (max-width: 800px) {
   .hotel-grid, .room-grid { grid-template-columns: 1fr; }
   .hero { padding-top: 45px; }
