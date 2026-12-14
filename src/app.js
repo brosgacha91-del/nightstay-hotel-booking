@@ -128,7 +128,7 @@ function showForm(hotel, room) {
       error.textContent = "Заполните все поля.";
       return;
     }
-    if (!/^\\+?[0-9 ()-]{10,18}$/.test(phone)) {
+    if (!/^\+?[0-9 ()-]{10,18}$/.test(phone)) {
       error.textContent = "Введите корректный номер телефона.";
       return;
     }
