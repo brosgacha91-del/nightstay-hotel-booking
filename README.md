@@ -17,7 +17,7 @@ npm run dev
 npm run build
 ```
 
-Ссылка на Vercel будет добавлена после деплоя.
+Сайт на Vercel: https://nightstay-hotel-booking.vercel.app
 
 ## Ключевые функции
 
