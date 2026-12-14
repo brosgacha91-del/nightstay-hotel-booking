@@ -1,0 +1,6 @@
+# Project Rules
+- Write simple, readable HTML, CSS and JavaScript.
+- Use clear names that are easy to understand.
+- Keep UI text in Russian.
+- Do not add complex frameworks or duplicate code.
+- Use separate files for data, page logic and styles.
